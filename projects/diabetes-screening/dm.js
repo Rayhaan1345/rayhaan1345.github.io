@@ -272,7 +272,7 @@
       var zeros = ["Glucose", "BloodPressure", "SkinThickness", "Insulin", "BMI"].filter(function (k) { return v[k] === 0; }).map(function (k) { return LABEL[k]; });
       if (zeros.length) msgs.push("In the training data, a 0 for " + and(zeros) + " meant the value was never measured.");
       note.textContent = msgs.length ? msgs.join(" ")
-        : "The app's default inputs give 0.356. Training pushed the score toward 1 for women with diabetes and toward 0 for women without, so it is a score and not a probability. It is a student project and not a medical tool.";
+        : "The app's default inputs give 0.356. Training pushed the score toward 1 for women with diabetes and toward 0 for women without, so it is a score and not a probability. It is not a medical tool.";
     }
 
     buildGauge(); buildNet(); update();
